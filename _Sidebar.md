@@ -1,0 +1,1 @@
+This wiki is big manual from 0 to 100% education from create and used network techology!
